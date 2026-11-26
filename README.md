@@ -5,7 +5,9 @@ A complete infrastructure ecosystem spanning on-premises environments, Microsoft
 The architecture brings together independent infrastructure projects into a cohesive  environment, including cloud foundations, networking, identity management, security, infrastructure automation, observability, and business continuity.
 
 ## Enterprise Architecture
+![Mavencrest Enterprise Architecture](architecture/level-1/enterprise-arch.png)
 
+*Level 1 — High-level architecture of the Mavencrest hybrid, on-premises, and multi-cloud ecosystem.*
 ## Architecture Levels
 
 | Level                                 | Description                                                                  |
